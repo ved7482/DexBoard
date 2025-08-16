@@ -1,0 +1,19 @@
+/* Shree Hari */
+
+@font-face {
+  font-family: littleQuotes;
+  src: url(../fonts/littleQuotes.ttf);
+}
+
+@font-face {
+  font-family: NeueMachinaR;
+  src: url(../fonts/NeueMachina-Regular.otf);
+}
+@font-face {
+  font-family: NeueMachinaL;
+  src: url(../fonts/NeueMachina-Light.otf);
+}
+@font-face {
+  font-family: NeueMachinaB;
+  src: url(../fonts/NeueMachina-Ultrabold.otf);
+}
